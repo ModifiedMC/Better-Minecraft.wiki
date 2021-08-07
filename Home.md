@@ -14,3 +14,4 @@ We hope to answer most of your questions about the modpack with this wiki. If yo
 **Optifine is not required to play the pack, however its compatible with performant mod where sodium reforged currently is not.**
 
 ![Bisect Hosting Code: MODIFIED](https://i.imgur.com/tiOARbh.png)
+![Use code MODIFIED!] (https://www.bisecthosting.com/modified)
