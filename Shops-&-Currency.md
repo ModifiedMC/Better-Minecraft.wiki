@@ -7,7 +7,7 @@
 You will need to craft a few things before we start.
 You will need from @calemiutils (can search this on JEI to help find the recipe's easier):
 * > 1x Bank.
-* > Quite a few Network cable. (From calemi utils NOT simple storage)
+* > Quite a few Network cables. (From calemi utils NOT simple storage)
 * > 1x Trading post per item you want to sell. (want to sell 20 items? you'll need 20 trading posts, etc.)
 * > 1x Security wrench (this is to edit your trading posts, restock them, change price, etc.)
 
