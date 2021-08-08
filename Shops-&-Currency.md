@@ -70,12 +70,12 @@ Plots are laid out with colors at SPAWN, once you find one you like remember the
 
 ![map](https://i.imgur.com/8cYfT4B.png)
 
-There you can purchase the "deed" to your chunk (PLEASE only buy 1 for the moment, we will be expanding later but we want to let everybody atleast have a chance to buy one, if you buy more than one, one will be voided.) Once you have this show TechnoSquirl on discord or in game and we will unlock the chunk and let you claim it. (If you are out of chunks to claim, we will provide you with one.)
+There you can purchase the "deed" to your chunk **(PLEASE only buy 1 for the moment, we will be expanding later but we want to let everybody atleast have a chance to buy one, if you buy more than one, one will be voided.)** Once you have this show TechnoSquirl on discord or in game and we will unlock the chunk and let you claim it. (If you are out of chunks to claim, we will provide you with one.)
 
 Once claimed instructions will be set out in the chest in the middle but for sake of repetition:
 
 - Just keep inside the border laid out. We need paths and stuff so do not build past it, other wise it will be removed. (you may build on top of it, just not past).
-- Use your space and be creative :D we don't expect everyone to be amazing at building but just try a little.
+- Use your space and be creative :D we don't expect everyone to be amazing at building but just try a little. Think like Hermitcraft shopping district.
 - If you are concerned about space you can dig down and add a basement or go up and add a couple of floors. Elevator blocks are your friends.
 
 **IMPORTANT**, people can only interact with the trading posts, if you put a door, trap door, or gate that needs to be opened in order to get into your shop, people will NOT be able to do so. So if you place one of those, be sure to leave it opened so people can get in!
