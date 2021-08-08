@@ -23,7 +23,7 @@ A slightly nicer version (with items ready to be sold) will look like this:
 
 ![Basic shop](https://i.imgur.com/PbJKsgz.png)
 
-## How to edit a shop:
+## How to edit a shop:<a name="how-to-edit-a-shop-"></a>
 
 
 
