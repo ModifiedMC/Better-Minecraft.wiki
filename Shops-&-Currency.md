@@ -70,7 +70,7 @@ Plots are laid out with colors at SPAWN, once you find one you like remember the
 
 ![map](https://i.imgur.com/8cYfT4B.png)
 
-There you can purchase the "deed" to your chunk, once you have this show TechnoSquirl on discord or in game and we will unlock the chunk and let you claim it. (If you are out of chunks to claim, we will provide you with one.)
+There you can purchase the "deed" to your chunk (PLEASE only buy 1 for the moment, we will be expanding later but we want to let everybody atleast have a chance to buy one, if you buy more than one, one will be voided.) Once you have this show TechnoSquirl on discord or in game and we will unlock the chunk and let you claim it. (If you are out of chunks to claim, we will provide you with one.)
 
 Once claimed instructions will be set out in the chest in the middle but for sake of repetition:
 
