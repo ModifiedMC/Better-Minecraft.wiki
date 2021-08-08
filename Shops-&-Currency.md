@@ -64,7 +64,7 @@ You will need to put a stack in the export filter of the material you want it to
 
 ## How to acquire land for your shop at spawn: <a name="how-to-acquire-land-for-your-shop-at-spawn-"></a>
 
-Now that you know how to set up a shop, if you want to do so at spawn you will need to purchase land, with in game currency, or RC. You can make this by selling stuff to the bank, we have a range of items and it will not take you too long to earn enough to purchase a plot. (prices vary by plot according to their size, bigger ones will cost more, etc.)
+Now that you know how to set up a shop, if you want to do so at spawn you will need to purchase land, with in game currency, otherwise known as RC. You can make this by selling stuff to the bank, we have a range of items and it will not take you too long to earn enough to purchase a plot. (prices vary by plot according to their size, bigger ones will cost more, etc.)
 
 Plots are laid out with colors at SPAWN, once you find one you like remember the number and head over to the leasing office shown here:
 
